@@ -1,0 +1,93 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #141e30, #243b55);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+
+.container {
+    background: #ffffff;
+    width: 100%;
+    max-width: 360px;
+    padding: 28px 24px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.3);
+}
+
+
+.container h1 {
+    font-size: 28px;
+    color: #243b55;
+    margin-bottom: 20px;
+}
+
+
+#output {
+    margin: 20px 0;
+    height: 140px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#output i {
+    font-size: 120px;
+    color: #ff6a00;
+    transition: transform 0.3s ease;
+}
+
+
+
+
+button {
+    width: 100%;
+    padding: 14px;
+    font-size: 16px;
+    font-weight: bold;
+    color: #fff;
+    background: linear-gradient(135deg, #ff6a00, #ee0979);
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    box-shadow: 0 10px 25px rgba(238, 9, 121, 0.4);
+    transform: translateY(-2px);
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 22px 18px;
+        border-radius: 16px;
+    }
+
+    .container h1 {
+        font-size: 22px;
+    }
+
+    #output i {
+        font-size: 100px;
+    }
+
+    button {
+        font-size: 15px;
+        padding: 12px;
+    }
+}
